@@ -1,3 +1,8 @@
+Bash:
+```sh
+export PS1="\w$ \e]1337;CurrentDir=\w\a"
+```
+
 ZSH:
 
 ```sh
