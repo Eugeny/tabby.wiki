@@ -1,6 +1,6 @@
 Bash:
 ```sh
-export PS1="\w$ \e]1337;CurrentDir=\w\a"
+export PS1="$PS1\e]1337;CurrentDir=\w\a"
 ```
 
 ZSH:
