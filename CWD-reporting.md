@@ -6,5 +6,5 @@ export PS1="$PS1\e]1337;CurrentDir=\w\a"
 ZSH:
 
 ```sh
-export PS1=$'\e]1337;CurrentDir=%/\x07'"$PS1"
+precmd () { echo -n "\x1b]1337;CurrentDir=$(pwd)\x07" }
 ```
