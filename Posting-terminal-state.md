@@ -2,7 +2,7 @@ This guide will help you capture the content from your terminal to help us debug
 
 See also: [Posting session output](https://github.com/Eugeny/terminus/wiki/Posting-session-output)
 
-> This only works starting with Feb 6 2019 nightly build or Alpha 102
+> This only works starting with Feb 6 2020 nightly build or Alpha 102
 
 > Please be advised that the **entire scrollback** from the current terminal will be copied. We recommend clearing the terminal first (`Ctrl-L`) and reproducing the issues in a "clean state".
 
