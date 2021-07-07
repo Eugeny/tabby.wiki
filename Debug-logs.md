@@ -1,7 +1,7 @@
 # 1. Open the DevTools
 
 
-DevTools can be opened with a hotkey (Ctrl-Shift-I, F12 or Cmd-Option-I) or via Settings:
+DevTools can be opened with a hotkey (Ctrl-Shift-i, Cmd-Option-i), via Settings, or start Tabby with a `--debug` flag:
 
 ![](https://i.imgur.com/6kxQVb3.png)
 
