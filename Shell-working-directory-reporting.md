@@ -4,10 +4,10 @@ With remote shells and WSL, there is no reliable way for a host terminal to dete
 
 Tabby allows shells to report their CWD using the [OSC 1337](https://iterm2.com/documentation-escape-codes.html) protocol, originally implemented by iTerm.
 
-This allow following:
+This allows following:
 
 * "Copy current path" context/tab menu item to work
-* SFTP panel will open in the shell's current directory
+* SFTP panel to open in the shell's current directory
 * Same for WinSCP
 
 
