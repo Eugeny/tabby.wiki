@@ -28,3 +28,6 @@ export PS1="$PS1\e]1337;CurrentDir=\w\a"
 ```sh
 precmd () { echo -n "\x1b]1337;CurrentDir=$(pwd)\x07" }
 ```
+
+
+<img src="https://ga-beacon.appspot.com/UA-3278102-18/github/wiki/cwd-detection" width="1"/>
