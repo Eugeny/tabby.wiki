@@ -11,7 +11,7 @@
 
 # How your data is used
 
-* I explicitly state that no data is being sold or given to any third parties or used for any purpose other than basic functionality of your website.
+* I explicitly state that no data is being sold or given to any third parties or used for any purpose other than the functionality of the application itself.
 
 # Access
 
@@ -19,7 +19,7 @@
 
 # Opt-out
 
-* You can request deletion of all data by contacting me at e@ajenti.org from e-mail you've used for sign-up.
+* You can request deletion of all data by contacting me at e@ajenti.org from the e-mail you've used for sign-up.
 
 # Canary Statement
 
