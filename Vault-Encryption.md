@@ -8,7 +8,7 @@ Cryptography
 
 Vault contents are encrypted using AES-256-CBC. Key is derived from the passphrase using PBKDF2 (SHA-512, 64 bit salt). Both IV and key salt are generated from a cryptographically safe random source.
 
-You can review the implementation here: https://github.com/Eugeny/terminus/blob/master/terminus-core/src/services/vault.service.ts
+You can review the implementation here: https://github.com/Eugeny/tabby/blob/master/tabby-core/src/services/vault.service.ts#L55-L94
 
 Config encryption
 ---
