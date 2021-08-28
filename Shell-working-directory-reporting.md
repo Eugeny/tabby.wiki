@@ -18,7 +18,7 @@ To enable this, add following to your shell's profile file and restart the shell
 `~/.bash_profile`:
 
 ```sh
-export PS1="$PS1\e]1337;CurrentDir=\w\a"
+export PS1="$PS1\e]1337;CurrentDir="'$(pwd)\a'
 ```
 
 ## ZSH
