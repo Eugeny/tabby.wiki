@@ -29,5 +29,12 @@ export PS1="$PS1\[\e]1337;CurrentDir="'$(pwd)\a\]'
 precmd () { echo -n "\x1b]1337;CurrentDir=$(pwd)\x07" }
 ```
 
+## Fish
 
-<img src="https://ga-beacon.appspot.com/UA-3278102-18/github/wiki/cwd-detection" width="1"/>
+`~/.config/fish/config.fish`:
+
+```sh
+function __tabby_working_directory_reporting --on-event fish_prompt
+    echo -en "\e]1337;CurrentDir=$PWD\x7"
+end
+```
