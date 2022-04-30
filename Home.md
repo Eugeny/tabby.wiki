@@ -1,1 +1,1 @@
-Welcome to the terminus wiki!
+Welcome to the Tabby wiki!
