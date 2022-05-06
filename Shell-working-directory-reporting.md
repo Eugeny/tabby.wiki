@@ -11,7 +11,7 @@ This allows following:
 * Same for WinSCP
 
 
-To enable this, add following to your shell's profile file and restart the shell / re-login:
+To enable this, add following to your **remote** shell's profile file and restart the shell / re-login:
 
 ## Bash
 
