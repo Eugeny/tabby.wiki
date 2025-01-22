@@ -7,4 +7,4 @@ To capture a debug log of your SSH connection:
 
 * Try to connect to your SSH host from Tabby
 * The first terminal show show the connection log
-* Private information is already redacted in the log, but it will still contain public keys.
+* Security-sensitive information is already redacted in the log, but it will still contain addresses and public keys.
